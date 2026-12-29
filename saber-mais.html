@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <title>Informações sobre o serviço | SDH Media</title>
+</head>
+
+<body>
+    <header class="header">
+        <section>
+            <a href="./index.html#home" class="logo">
+                <img src="./img/logotipo.png" alt="SDH Media">
+            </a>
+            <a class="order-back" href="./index.html#serviços">Voltar aos serviços</a>
+        </section>
+    </header>
+
+    <main>
+        <section class="service-info-section" aria-live="polite">
+            <article class="service-info-panel" id="service-info" hidden>
+                <img class="service-detail-image" id="service-image" alt="">
+                <div class="service-info-content">
+                    <p class="service-kicker">Serviços SDH Media</p>
+                    <h1 id="service-title"></h1>
+                    <p class="service-info-lead" id="service-lead"></p>
+                    <h2>Como podemos ajudar</h2>
+                    <p class="service-info-description" id="service-description"></p>
+                    <ul class="service-highlights" id="service-highlights"></ul>
+                    <div class="service-info-actions">
+                        <a class="btn" id="service-order-link">Pedir este serviço</a>
+                        <a class="service-back-link" href="./index.html#serviços">Ver todos os serviços</a>
+                    </div>
+                </div>
+            </article>
+
+            <div class="service-not-found" id="service-not-found" hidden>
+                <h1>Serviço não encontrado</h1>
+                <p>Selecione um dos serviços disponíveis para consultar mais informações.</p>
+                <a href="./index.html#serviços">Voltar aos serviços</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="./saber-mais.js"></script>
+</body>
+
+</html>

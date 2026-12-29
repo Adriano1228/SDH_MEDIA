@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <title>Fazer encomenda | SDH Media</title>
+</head>
+
+<body>
+    <header class="header order-header">
+        <section>
+            <a href="./index.html#home" class="logo">
+                <img src="./img/logotipo.png" alt="SDH Media">
+            </a>
+            <a class="order-back" href="./index.html#serviços">Voltar aos serviços</a>
+        </section>
+    </header>
+
+    <main>
+        <section class="order-section" aria-labelledby="order-title">
+            <h1 id="order-title">Faça a sua encomenda</h1>
+            <p class="order-intro">Conte-nos o que precisa e indique o orçamento que pretende dedicar ao projeto. A nossa equipa entrará em contacto para confirmar os detalhes e o valor final.</p>
+
+            <form class="order-form" id="order-form">
+                <div class="order-field">
+                    <label for="client-name">Nome</label>
+                    <input id="client-name" name="client_name" autocomplete="name" required>
+                </div>
+
+                <div class="order-field">
+                    <label for="client-phone">WhatsApp ou telefone</label>
+                    <input id="client-phone" name="phone" type="tel" autocomplete="tel" placeholder="+244 9XX XXX XXX" required>
+                </div>
+
+                <div class="order-field">
+                    <label for="service">Serviço pretendido</label>
+                    <select id="service" name="service" required>
+                        <option value="">Selecione um serviço</option>
+                        <option value="design-grafico">Design Gráfico</option>
+                        <option value="gestao-redes-sociais">Gestão de Redes Sociais</option>
+                        <option value="trafego-pago">Gestão de Tráfego Pago</option>
+                        <option value="cobertura-eventos">Cobertura de Eventos</option>
+                        <option value="videos-publicitarios">Vídeos Publicitários</option>
+                        <option value="desenvolvimento-web">Desenvolvimento Web</option>
+                    </select>
+                </div>
+
+                <div class="order-field">
+                    <label for="budget">Orçamento estimado</label>
+                    <select id="budget" name="budget" required>
+                        <option value="">Selecione uma faixa</option>
+                        <option value="Até 50.000 Kz">Até 50.000 Kz</option>
+                        <option value="50.000 a 100.000 Kz">50.000 a 100.000 Kz</option>
+                        <option value="100.000 a 250.000 Kz">100.000 a 250.000 Kz</option>
+                        <option value="250.000 a 500.000 Kz">250.000 a 500.000 Kz</option>
+                        <option value="Mais de 500.000 Kz">Mais de 500.000 Kz</option>
+                        <option value="custom">Outro valor</option>
+                        <option value="Ainda não definido">Ainda não defini</option>
+                    </select>
+                </div>
+
+                <div class="order-field order-budget-custom" id="custom-budget-field" hidden>
+                    <label for="custom-budget">Indique o valor em Kz</label>
+                    <input id="custom-budget" name="custom_budget" type="number" min="1" step="1" placeholder="Ex.: 75000" disabled>
+                </div>
+
+                <fieldset class="order-service-fields" data-service-fields="design-grafico" hidden disabled>
+                    <legend>Detalhes de design gráfico</legend>
+                    <div class="order-field">
+                        <label for="design-type">Que material pretende criar?</label>
+                        <select id="design-type" name="design_type" required>
+                            <option value="">Selecione</option>
+                            <option>Flyer ou cartaz</option>
+                            <option>Logótipo</option>
+                            <option>Identidade visual</option>
+                            <option>Outro material gráfico</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <fieldset class="order-service-fields" data-service-fields="gestao-redes-sociais" hidden disabled>
+                    <legend>Detalhes de redes sociais</legend>
+                    <div class="order-field">
+                        <label for="social-networks">Em que redes pretende trabalhar?</label>
+                        <input id="social-networks" name="social_networks" placeholder="Ex.: Instagram, Facebook, TikTok" required>
+                    </div>
+                    <div class="order-field">
+                        <label for="social-profile">Perfil ou página (se já existir)</label>
+                        <input id="social-profile" name="social_profile" placeholder="Ex.: @nomedamarca">
+                    </div>
+                </fieldset>
+
+                <fieldset class="order-service-fields" data-service-fields="trafego-pago" hidden disabled>
+                    <legend>Detalhes da campanha</legend>
+                    <div class="order-field">
+                        <label for="campaign-goal">O que pretende divulgar?</label>
+                        <input id="campaign-goal" name="campaign_goal" placeholder="Produto, serviço ou promoção" required>
+                    </div>
+                    <div class="order-field">
+                        <label for="campaign-platform">Plataforma pretendida</label>
+                        <select id="campaign-platform" name="campaign_platform" required>
+                            <option value="">Selecione</option>
+                            <option>Facebook e Instagram</option>
+                            <option>TikTok</option>
+                            <option>Google</option>
+                            <option>Preciso de orientação</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <fieldset class="order-service-fields" data-service-fields="cobertura-eventos" hidden disabled>
+                    <legend>Detalhes do evento</legend>
+                    <div class="order-field">
+                        <label for="event-date">Data do evento</label>
+                        <input id="event-date" name="event_date" type="date" required>
+                    </div>
+                    <div class="order-field">
+                        <label for="event-location">Local do evento</label>
+                        <input id="event-location" name="event_location" placeholder="Cidade ou endereço" required>
+                    </div>
+                </fieldset>
+
+                <fieldset class="order-service-fields" data-service-fields="videos-publicitarios" hidden disabled>
+                    <legend>Detalhes do vídeo</legend>
+                    <div class="order-field">
+                        <label for="video-purpose">Que tipo de vídeo pretende produzir?</label>
+                        <input id="video-purpose" name="video_purpose" placeholder="Ex.: anúncio, apresentação de produto" required>
+                    </div>
+                    <div class="order-field">
+                        <label for="video-duration">Duração aproximada (se souber)</label>
+                        <input id="video-duration" name="video_duration" placeholder="Ex.: 30 segundos">
+                    </div>
+                </fieldset>
+
+                <fieldset class="order-service-fields" data-service-fields="desenvolvimento-web" hidden disabled>
+                    <legend>Detalhes do site</legend>
+                    <div class="order-field">
+                        <label for="website-type">Que tipo de site precisa?</label>
+                        <select id="website-type" name="website_type" required>
+                            <option value="">Selecione</option>
+                            <option>Site institucional</option>
+                            <option>Loja online</option>
+                            <option>Página de apresentação ou campanha</option>
+                            <option>Outro tipo de site</option>
+                        </select>
+                    </div>
+                    <div class="order-field">
+                        <label for="website-features">Funcionalidades desejadas (se souber)</label>
+                        <input id="website-features" name="website_features" placeholder="Ex.: catálogo, pagamentos, marcações">
+                    </div>
+                </fieldset>
+
+                <div class="order-field order-notes">
+                    <label for="project-details">Conte-nos mais sobre o projeto (opcional)</label>
+                    <textarea id="project-details" name="project_details" rows="4" placeholder="Objetivos, referências ou outros detalhes importantes"></textarea>
+                </div>
+
+                <p class="order-note">Ao continuar, será preparada uma mensagem no WhatsApp. A encomenda só será enviada depois de confirmar e enviar essa mensagem.</p>
+                <button class="btn order-submit" type="submit">Continuar pelo WhatsApp</button>
+            </form>
+
+            <noscript>
+                <p class="order-noscript">Ative o JavaScript para preparar o pedido. Também pode contactar-nos pelo WhatsApp através do número +244 939 235 247.</p>
+            </noscript>
+        </section>
+    </main>
+
+    <script src="./encomenda.js"></script>
+</body>
+
+</html>
